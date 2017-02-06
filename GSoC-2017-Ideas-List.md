@@ -15,11 +15,12 @@ Expected results: Modular admin panel with ability to add custom elements.
 
 Knowledge prerequisite: PHP, JavaScript, ReactJS, Unit testing, Git
 
-SeoToaster - 
+SeoToaster - Implement plugins system.
 
 ***
 
-Expected results: 
+Expected results: Ability to add new plugin(module) to the CMS. Store information about the plugin.
+Have ability to group plugins. Make it accessible via general API.
 
 Knowledge prerequisite: PHP, MySQL, JavaScript, Unit testing, Git
 
