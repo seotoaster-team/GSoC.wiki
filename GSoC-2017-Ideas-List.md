@@ -24,10 +24,10 @@ Have ability to group plugins. Make it accessible via general API.
 
 Knowledge prerequisite: PHP, MySQL, Unit testing, Git
 
-SeoToaster -
+SeoToaster - Internationalization module.
 
 ***
 
-Expected results: 
+Expected results: Multilingual User Interface.
 
 Knowledge prerequisite: PHP, MySQL, JavaScript, Unit testing, Git
