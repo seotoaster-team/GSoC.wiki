@@ -15,7 +15,7 @@ Expected results: Modular admin panel with ability to add custom elements.
 
 Knowledge prerequisite: PHP, JavaScript, ReactJS, Unit testing, Git
 
-**SeoToaster - Implement plugins system.**
+**SeoToaster - Plugins system.**
 
 ***
 
