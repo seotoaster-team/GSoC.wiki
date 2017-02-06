@@ -22,7 +22,7 @@ SeoToaster - Implement plugins system.
 Expected results: Ability to add new plugin(module) to the CMS. Store information about the plugin.
 Have ability to group plugins. Make it accessible via general API.
 
-Knowledge prerequisite: PHP, MySQL, JavaScript, Unit testing, Git
+Knowledge prerequisite: PHP, MySQL, Unit testing, Git
 
 SeoToaster -
 
