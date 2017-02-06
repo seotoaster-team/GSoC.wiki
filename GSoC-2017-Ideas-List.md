@@ -8,12 +8,12 @@ performance corporate websites, blog & news, membership websites and more.
 ***
 These are grouped by project.
 
-SeoToaster -
+SeoToaster - Admin panel 
 ***
 
-Expected results: 
+Expected results: Modular admin panel with ability to add custom elements.
 
-Knowledge prerequisite: PHP, MySQL, JavaScript, Unit testing, Git
+Knowledge prerequisite: PHP, JavaScript, ReactJS, Unit testing, Git
 
 SeoToaster - 
 
