@@ -8,7 +8,7 @@ performance corporate websites, blog & news, membership websites and more.
 ***
 These are grouped by project.
 
-**SeoToaster - Admin panel **
+**SeoToaster - Admin panel**
 ***
 
 Expected results: Modular admin panel with ability to add custom elements.
