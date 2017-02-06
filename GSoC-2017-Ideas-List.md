@@ -9,25 +9,24 @@ performance corporate websites, blog & news, membership websites and more.
 These are grouped by project.
 
 **SeoToaster - Admin panel**
-***
 
 Expected results: Modular admin panel with ability to add custom elements.
 
 Knowledge prerequisite: PHP, JavaScript, ReactJS, Unit testing, Git
 
-**SeoToaster - Plugins system.**
-
 ***
+**SeoToaster - Plugins system.**
 
 Expected results: Ability to add new plugin(module) to the CMS. Store information about the plugin.
 Have ability to group plugins. Make it accessible via general API.
 
 Knowledge prerequisite: PHP, MySQL, Unit testing, Git
 
-**SeoToaster - Internationalization module.**
-
 ***
+**SeoToaster - Internationalization module.**
 
 Expected results: Multilingual User Interface.
 
 Knowledge prerequisite: PHP, MySQL, JavaScript, Unit testing, Git
+
+***
