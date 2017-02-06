@@ -5,8 +5,10 @@ performance corporate websites, blog & news, membership websites and more.
 
 **Ideas**
 
-***
 These are grouped by project.
+
+***
+
 
 **SeoToaster - Admin panel**
 
