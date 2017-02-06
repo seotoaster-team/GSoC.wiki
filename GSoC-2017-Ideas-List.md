@@ -12,6 +12,7 @@ SeoToaster -
 ***
 
 Expected results: 
+
 Knowledge prerequisite: PHP, MySQL, JavaScript, Unit testing, Git
 
 SeoToaster - 
@@ -19,6 +20,7 @@ SeoToaster -
 ***
 
 Expected results: 
+
 Knowledge prerequisite: PHP, MySQL, JavaScript, Unit testing, Git
 
 SeoToaster -
@@ -26,4 +28,5 @@ SeoToaster -
 ***
 
 Expected results: 
+
 Knowledge prerequisite: PHP, MySQL, JavaScript, Unit testing, Git
